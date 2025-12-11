@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">FitLife</string>
+    <string name="default_web_client_id">9579528757-tgvbrovg8arb4bgk8g6s3bvfmhmmoi90.apps.googleusercontent.com</string>
+    <string name="facebook_app_id">963930725754974</string>
+    <string name="recipe_image">recipe image</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="add">Add</string>
+    <string name="splash_image_description">Splash image for login screen</string>
+    <string name="facebook_logo_description">Facebook logo</string>
+    <string name="google_logo_description">Google logo</string>
+    <string name="reset_password_description">Reset password link</string>
+    <string name="enter_recipe_name">Enter recipe name</string>
+    <string name="enter_recipe_description">Enter recipe description</string>
+    <string name="save">Save</string>
+    <string name="upload_data">Upload Data</string>
+    <string name="add_recipe">Add_Recipe</string>
+    <string name="update">Update</string>
+    <string name="add_recipe1">Add Recipe</string>
+    <string name="add_recipe_">Add Recipe</string>
+    <string name="openDrawer">Open Drawer</string>
+    <string name="closeDrawer">Close Drawer</string>
+</resources>
